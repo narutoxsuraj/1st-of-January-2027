@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#160f19">
+  <title>Our First Chapter | Just for you ♡</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+  <div class="grain"></div>
+  <div class="heart-rain" id="heartRain" aria-hidden="true"></div>
+
+  <section class="gate" id="gate" aria-label="Secret entry">
+    <div class="gate-card">
+      <div class="gate-heart">♡</div>
+      <p class="eyebrow">a little secret, just for you</p>
+      <h1>Hey, <em>you.</em></h1>
+      <p class="gate-copy">This little world is only for the girl who made my 2026 special.</p>
+      <label for="passcode">Enter our secret password</label>
+      <input id="passcode" type="password" placeholder="Our little secret…" autocomplete="off">
+      <button class="button gate-button" id="unlockBtn">Unlock my surprise ♡</button>
+      <p class="gate-error" id="gateError" role="alert"></p>
+      <p class="gate-hint">Hint: our story began on 01.01.2026</p>
+    </div>
+  </section>
+
+  <header class="hero">
+    <nav><span class="brand">for my favourite person ♡</span><span class="date">01.01.2026 — 01.01.2027</span></nav>
+    <div class="hero-content">
+      <p class="eyebrow">365 days • countless memories</p>
+      <h1>Our First<br><em>Chapter.</em></h1>
+      <p class="intro">Ek saal, hazaar yaadein… aur meri favourite person tum. ❤️</p>
+      <a class="button" href="#film">relive our story <span>↓</span></a>
+    </div>
+    <div class="hero-photo"><img src="assets/memory-04.jpg" alt="A memory from our year together"></div>
+    <span class="side-note">made with love · just for you</span>
+    <button class="music-toggle" id="musicToggle" aria-pressed="false"><span class="music-icon">♫</span><span id="musicLabel">Play our song</span></button>
+  </header>
+
+  <main>
+    <section class="film section" id="film">
+      <div class="section-heading">
+        <p class="eyebrow">press play on us</p>
+        <h2>A little movie<br><em>of our memories.</em></h2>
+        <p>Yeh sirf photos nahi hain. Har frame ke peeche ek moment hai jo mere liye special hai.</p>
+      </div>
+      <div class="video-frame">
+        <video controls playsinline preload="metadata" poster="assets/memory-04.jpg">
+          <source src="assets/our-story.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </section>
+
+    <section class="gallery section" id="memories">
+      <div class="section-heading center">
+        <p class="eyebrow">little pieces of forever</p>
+        <h2>Our kind of <em>magic.</em></h2>
+        <p>Random moments. Real smiles. Memories I would choose again.</p>
+      </div>
+      <div class="photo-grid">
+        <figure class="photo tall"><img src="assets/memory-01.jpg" alt="Memory one"><figcaption>the beginning of a beautiful chapter</figcaption></figure>
+        <figure class="photo"><img src="assets/memory-02.jpg" alt="Memory two"><figcaption>little moments, big feelings</figcaption></figure>
+        <figure class="photo"><img src="assets/memory-03.jpg" alt="Memory three"><figcaption>my favourite kind of days</figcaption></figure>
+        <figure class="photo tall"><img src="assets/memory-04.jpg" alt="Memory four"><figcaption>somewhere with you</figcaption></figure>
+        <figure class="photo"><img src="assets/memory-05.jpg" alt="Memory five"><figcaption>the smiles I keep replaying</figcaption></figure>
+        <figure class="photo"><img src="assets/memory-06.jpg" alt="Memory six"><figcaption>just us being us</figcaption></figure>
+        <figure class="photo"><img src="assets/memory-07.jpg" alt="Memory seven"><figcaption>one year, many stories</figcaption></figure>
+        <figure class="photo"><img src="assets/memory-08.jpg" alt="Memory eight"><figcaption>and so much more to come</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="timeline section">
+      <p class="eyebrow">from 01.01.2026 to 01.01.2027</p>
+      <h2>One year.<br><em>One beautiful beginning.</em></h2>
+      <div class="timeline-line">
+        <article><span>01 / 01 / 2026</span><h3>It started with us.</h3><p>Ek naya chapter shuru hua. Mujhe nahi pata tha kitni memories banengi, bas itna pata tha ki tum special ho.</p></article>
+        <article><span>THE DAYS IN BETWEEN</span><h3>Every little moment.</h3><p>Hasi, baatein, trips, silly nok-jhok — sabne milkar is saal ko apna banaya.</p></article>
+        <article><span>01 / 01 / 2027</span><h3>Our first anniversary.</h3><p>Aaj pehla chapter complete hua. I hope hum aage bhi ek dusre ko samajhein, support karein aur grow karein.</p></article>
+      </div>
+    </section>
+
+    <section class="heart-reveal section">
+      <div class="reveal-card">
+        <p class="eyebrow">there's one more thing</p>
+        <div class="big-heart" aria-hidden="true">♡</div>
+        <h2>Open my <em>heart.</em></h2>
+        <p>Ek chhoti si baat hai jo main tumhe kehna chahta hoon…</p>
+        <button class="button" id="revealBtn">Open my heart ♡</button>
+        <div class="hidden-message" id="hiddenMessage" hidden>
+          <p>In one year, tum sirf meri memories ka hissa nahi bani… tum meri everyday life ka woh special part ban gayi jiska main genuinely thankful hoon.</p>
+          <p>Main perfect nahi hoon, aur humara har din perfect nahi tha. But I want to keep learning, understanding and choosing us — honestly, patiently, and with love.</p>
+          <p class="message-end">Tum ho toh meri story aur beautiful lagti hai. ❤️</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="promises section">
+      <div class="section-heading center">
+        <p class="eyebrow">not just words — a little intention</p>
+        <h2>Promises for our <em>next chapters.</em></h2>
+        <p>Main bade-bade claims nahi karunga. Bas kuch cheezein hain jinhe main dil se nibhana chahta hoon.</p>
+      </div>
+      <div class="promise-grid">
+        <article><span>01</span><h3>Listen, not assume.</h3><p>Jab kuch bother kare, pehle samajhne ki koshish karunga — bina judge kiye.</p></article>
+        <article><span>02</span><h3>Grow together.</h3><p>Ek dusre ke dreams ko support karenge, aur apni individuality bhi respect karenge.</p></article>
+        <article><span>03</span><h3>Choose honesty.</h3><p>Hard conversations se bhaagne ke bajaye, honestly aur calmly baat karenge.</p></article>
+        <article><span>04</span><h3>Keep making memories.</h3><p>Chhoti dates, random laughs, naye places — ordinary days ko bhi special banayenge.</p></article>
+      </div>
+      <p class="promise-note">And most importantly: respect, trust, space aur kindness — always. ♡</p>
+    </section>
+
+    <section class="letter section" id="letter">
+      <div class="letter-card">
+        <p class="eyebrow">a note from my heart</p>
+        <h2>For <em>you.</em></h2>
+        <p>Happy 1st Anniversary, meri jaan. ❤️</p>
+        <p>1 January 2026 se lekar aaj tak, humne kitni saari memories banayi hain. Kabhi hasi, kabhi chhoti si nok-jhok, kabhi random moments — aur kabhi aise pal jo simple the, but mere liye bahut special ban gaye.</p>
+        <p>Main ye nahi kahunga ki har din perfect tha. But I'm genuinely grateful ki in moments mein tum mere saath thi. Tumhari smile, tumhari baatein aur tumhara woh chhota sa attitude — sab kuch apna sa lagta hai.</p>
+        <p>Thank you for being a part of my life and for making this year memorable. I hope hum aage bhi ek dusre ko samajhte hue, support karte hue aur naye memories banate hue grow karein.</p>
+        <p>Ye page aur ye video bas ek chhota sa reminder hai of our first chapter.</p>
+        <p class="signoff">Happy one year to us. I love you. <span>♡</span></p>
+        <p class="signature">— Yours</p>
+      </div>
+    </section>
+
+    <section class="finale">
+      <p class="eyebrow">to every chapter after this</p>
+      <h2>Still choosing<br><em>our story.</em></h2>
+      <p>Here's to more sunsets, silly laughs, long talks and memories.</p>
+      <span class="heart">♡</span>
+    </section>
+  </main>
+  <footer>made with love · 01.01.2027</footer>
+  <audio id="backgroundMusic" loop preload="auto"><source src="assets/love-theme.wav" type="audio/wav"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
